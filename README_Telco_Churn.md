@@ -15,6 +15,8 @@ This project tackles the churn problem through a comprehensive, multi-step appro
 
 ## 📊 Dashboard Insights & Business Recommendations
 
+![PowerBI Dashboard](Customer_Churn_Analysis.png)
+
 A comprehensive PowerBI dashboard was developed to visualize customer data and extract actionable insights.
 
 ### Key Performance Indicators (KPIs)
